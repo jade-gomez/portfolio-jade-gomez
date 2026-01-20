@@ -37,9 +37,9 @@ header {
 
 #burger-menu {
   cursor: pointer;
-  height: 27px;
-  width: 27px;
-  margin: 50px;
+  height: 32px;
+  width: 32px;
+  // margin: 50px;
   overflow: visible;
   position: relative;
   z-index: 2;
@@ -65,21 +65,21 @@ header {
   span:before {
     left: 0px;
     top: -10px;
-    width: 27px;
+    width: 32px;
   }
 
   // MIDDLE
   span {
     right: 0px;
     top: 13px;
-    width: 27px;
+    width: 32px;
   }
 
   // BOTTOM
   span:after {
     left: 0px;
     top: 10px;
-    width: 27px;
+    width: 32px;
   }
 
   // ROTATION ON CLICK
@@ -88,14 +88,14 @@ header {
     span:before {
       top: 0px;
       transform: rotate(90deg);
-      width: 27px;
+      width: 32px;
     }
 
     // MIDDLE
     span {
       transform: rotate(-45deg);
       top: 13px;
-      width: 27px;
+      width: 32px;
     }
 
     // BOTTOM
@@ -116,7 +116,7 @@ header {
   min-width: 100%;
   min-height: 300px;
   position: fixed;
-  top: 100;
+  top: 70px;
   left: 0;
   visibility: hidden;
   opacity: 0;
